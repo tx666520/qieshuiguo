@@ -1,0 +1,32 @@
+{
+  "songs": [
+    {
+      "id": "authorized-song-001",
+      "title": "授权中文歌 1",
+      "artist": "歌手名",
+      "audio": "/songs/authorized-song-001.mp3",
+      "lrc": "/songs/authorized-song-001.lrc",
+      "bpm": 112,
+      "duration": 60,
+      "targetScore": 320,
+      "lives": 5,
+      "description": "中文热歌原声关卡",
+      "license": "User provided authorization",
+      "sourceUrl": ""
+    },
+    {
+      "id": "authorized-song-002",
+      "title": "授权中文歌 2",
+      "artist": "歌手名",
+      "audio": "/songs/authorized-song-002.m4a",
+      "lrc": "/songs/authorized-song-002.lrc",
+      "bpm": 128,
+      "duration": 75,
+      "targetScore": 420,
+      "lives": 5,
+      "description": "中文热歌原声关卡",
+      "license": "User provided authorization",
+      "sourceUrl": ""
+    }
+  ]
+}
